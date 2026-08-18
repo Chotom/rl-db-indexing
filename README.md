@@ -1,3 +1,5 @@
+
+
 # rl-db-indexing
 
 Database indexes tuning with agent using reinforcement learning techniques.\
@@ -121,7 +123,7 @@ The environment is now ready and you can:
     nohup python cli/train_agent.py &> data/train.log &
     ```
 
-    It is possible to stop training at any time (without need of resetting environment) by sending the script SINGINT
+    It is possible to stop training at any time (without need of resetting environment) by sending the script SIGINT
     (CTRL+C). In case of example way of running training shown above, it can be done with:
     ```shell
     kill -2 PID   # change PID to process id (can be established using 'ps' command)
